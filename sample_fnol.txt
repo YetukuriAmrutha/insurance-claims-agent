@@ -1,0 +1,8 @@
+Policyholder Name: Ravi Kumar
+Policy Number: POL123456
+Vehicle Number: TS09AB1234
+Date of Accident: 2024-12-18
+Location: Hyderabad
+Type of Accident: Rear-end collision
+Description: The insured vehicle was hit from behind at a traffic signal, causing damage to the rear bumper.
+Estimated Damage Cost: 45000
